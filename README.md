@@ -10,7 +10,7 @@
 
 ## 🧑‍💻 Sobre mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** (3º período), com foco em criar soluções completas — do banco de dados à interface do usuário. Estou em busca da minha primeira oportunidade profissional para aplicar meus conhecimentos, crescer como desenvolvedor e contribuir com projetos reais.
+Sou estudante de **Análise e Desenvolvimento de Sistemas** (4º período), com foco em criar soluções completas — do banco de dados à interface do usuário. Estou em busca da minha primeira oportunidade profissional para aplicar meus conhecimentos, crescer como desenvolvedor e contribuir com projetos reais.
 
 - 🎓 **Formação:** Análise e Desenvolvimento de Sistemas — 4º Período
 - 🎯 **Objetivo:** Estágio ou primeiro emprego na área de desenvolvimento de software
