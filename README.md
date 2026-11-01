@@ -1,83 +1,91 @@
-<div align="center">
+# 👋 Olá! Eu sou o Robson Dias
 
-# 👋 Olá, eu sou Robson Dias!
+### Estudante de Análise e Desenvolvimento de Sistemas | Foco em Infraestrutura de TI
 
-### Desenvolvedor Full Stack em busca de estágio ou primeiro emprego 🚀
-
-</div>
-
----
-
-## 🧑‍💻 Sobre mim
-
-Sou estudante de **Análise e Desenvolvimento de Sistemas** (4º período), com foco em criar soluções completas — do banco de dados à interface do usuário. Estou em busca da minha primeira oportunidade profissional para aplicar meus conhecimentos, crescer como desenvolvedor e contribuir com projetos reais.
-
-- 🎓 **Formação:** Análise e Desenvolvimento de Sistemas — 4º Período
-- 🎯 **Objetivo:** Estágio ou primeiro emprego na área de desenvolvimento de software
-- 💡 **Interesse:** Front-end, Back-end e Mobile
-- 📍 **Disponibilidade:** Imediata
+📍 Rio de Janeiro, Brasil  
+🎯 Buscando *estágio* ou *vaga júnior* em Infraestrutura, Suporte Técnico ou Redes  
+🚀 Evoluindo para *Cloud Computing* e *Cibersegurança*
 
 ---
 
-## 🛠️ Tecnologias & Ferramentas
+### 🧠 Sobre mim
 
-### 🎨 Front-end
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+Sou estudante do *4º período* de Análise e Desenvolvimento de Sistemas na UNISUAM.  
+Atualmente estou construindo uma base sólida em infraestrutura através de laboratórios práticos com virtualização, redes e Linux.
 
-### ⚙️ Back-end & Banco de Dados
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
+Tenho experiência prática com montagem e manutenção de computadores, monitoramento de sistemas e resolução de problemas técnicos. Estou direcionando minha carreira para a área de *Infraestrutura de TI*, com o objetivo de migrar futuramente para Cloud ou Cibersegurança.
 
 ---
 
-## 📂 Projetos em Destaque
+### 🛠️ Tecnologias e Ferramentas
+
+*Infraestrutura & Sistemas*  
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat&logo=virtualbox&logoColor=white)
+![Networking](https://img.shields.io/badge/Redes-TCP%2FIP-blue?style=flat)
+
+*Ferramentas*  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+
+*Desenvolvimento (base)*  
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat&logo=react&logoColor=black)
+
+---
+
+### 📂 Projetos em Destaque
 
 | Projeto | Descrição | Tecnologias |
-|--------|-----------|------------|
-| [Quiz back-end](https://github.com/robsondev98/quiz-back-end) | Mini quiz de perguntas e respostas com sessões PHP | PHP, CSS |
-| [Venda de Carros](https://github.com/robsondev98/venda-de-carro) | Interface de venda de veículos | HTML, CSS |
-| [Foco Total](https://github.com/robsondev98/foco-total) | Aplicativo Mobile de bem-estar digital | React Native |
-
-
----
-
-## 💼 Aberto a Oportunidades
-
-Estou disponível para **estágios** e **vagas de desenvolvedor júnior**. Se você tem uma oportunidade ou quer bater um papo sobre tecnologia, fique à vontade para me chamar!
+|--------|-----------|-------------|
+| 🖥️ **[home-lab](https://github.com/robsondev98/home-lab)** | Laboratório virtualizado com Ubuntu + Windows. Configuração de rede interna, compartilhamento de arquivos (Samba), scripts de administração e documentação completa. | VirtualBox, Linux, Redes, Bash |
+| 📱 **[foco-total](https://github.com/robsondev98/foco-total)** | Aplicativo mobile focado em bem-estar digital e produtividade. | React Native, TypeScript |
+| 🧠 **[quiz-back-end](https://github.com/robsondev98/quiz-back-end)** | Sistema de quiz com perguntas e respostas utilizando sessões. | PHP, CSS |
+| 🚗 **[venda-de-carro](https://github.com/robsondev98/venda-de-carro)** | Interface web para venda de veículos. | HTML, CSS |
 
 ---
 
-## 📫 Contato
+### 📈 O que estou estudando
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Robson%20Dias-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robson-dias-21688b362/)
-[![Gmail](https://img.shields.io/badge/Gmail-Robsondev98@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Robsondev98@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-robsondev98-181717?style=for-the-badge&logo=github)](https://github.com/robsondev98)
+- Administração de sistemas Linux
+- Redes de computadores (TCP/IP, DNS, DHCP)
+- Virtualização e montagem de laboratórios
+- Fundamentos de Cloud (AWS e Azure)
+- Boas práticas de documentação técnica
+- Segurança básica de sistemas
 
 ---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=robsondev98&color=blue&style=flat-square" alt="Profile views"/>
+### 🎯 Objetivos de carreira
 
-  *"Todo grande desenvolvedor um dia foi um iniciante."*
-</div>
+1. Conseguir estágio ou vaga júnior em *Infraestrutura de TI / Suporte Técnico*
+2. Fortalecer conhecimentos em Linux, redes e servidores
+3. Iniciar estudos em *Cloud Computing* (AWS / Azure)
+4. Evoluir futuramente para áreas de *Cloud* ou *Cibersegurança*
 
-<!--
-**robsondev98/robsondev98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 📊 GitHub Stats
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Robson GitHub Stats](https://github-readme-stats.vercel.app/api?username=robsondev98&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=robsondev98&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+### 📫 Contato
+
+- 📧 Email: **RobsonDev98@gmail.com*
+- 💼 LinkedIn: [linkedin.com/in/robson-dias-21688b362](https://linkedin.com/in/robson-dias-21688b362)
+- 🐙 GitHub: [github.com/robsondev98](https://github.com/robsondev98)
+
+---
+
+⭐️ A melhor forma de aprender infraestrutura é colocando a mão na massa.
