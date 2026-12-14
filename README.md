@@ -15,7 +15,7 @@ Atualmente estou construindo uma base sólida em infraestrutura através de labo
 
 Tenho experiência prática com montagem e manutenção de computadores, monitoramento de sistemas e resolução de problemas técnicos. Estou direcionando minha carreira para a área de *Infraestrutura de TI*, com o objetivo de migrar futuramente para Cloud ou Cibersegurança.
 
-Na experiência prática, atuo com suporte técnico nos Supermercados Mundial, com manutenção de computadores, atendimento a chamados, diagnóstico, montagem de setups, troca de hardware e periféricos, atualização de sistemas e instalação de software.
+Na experiência prática, atuei com suporte técnico nos Supermercados Mundial (2024–2026), com manutenção de computadores, atendimento a chamados, diagnóstico, montagem de setups, troca de hardware e periféricos, atualização de sistemas e instalação de software.
 
 ---
 
