@@ -49,8 +49,8 @@ Na experiência prática, atuo com suporte técnico nos Supermercados Mundial, c
 |--------|-----------|-------------|
 | 🖥️ **[home-lab](https://github.com/robsondev98/home-lab)** | Laboratório virtualizado com Ubuntu + Windows. Configuração de rede interna, compartilhamento de arquivos (Samba), scripts de administração e documentação completa. | VirtualBox, Linux, Redes, Bash |
 | 📱 **[foco-total](https://github.com/robsondev98/foco-total)** | Aplicativo mobile focado em bem-estar digital e produtividade. | React Native, TypeScript |
-| 🍕 **Site de pizzaria** | Site de pizzaria com cardápio digital, carrinho e pedido pelo WhatsApp. | HTML, CSS, JavaScript |
-| 💈 **Site de agendamento para barbearia** | Site de agendamento para barbearia com planos e confirmação pelo WhatsApp. | HTML, CSS, JavaScript |
+| 🍕 **[pizzaria-delivery](https://github.com/robsondev98/pizzaria-delivery)** | Site de pizzaria com cardápio digital, carrinho e pedido pelo WhatsApp. | HTML, CSS, JavaScript |
+| 💈 **[barbershop-corte-show](https://github.com/robsondev98/barbershop-corte-show)** | Site de agendamento para barbearia com planos e confirmação pelo WhatsApp. | HTML, CSS, JavaScript |
 
 ---
 
