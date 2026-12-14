@@ -3,17 +3,19 @@
 ### Estudante de Análise e Desenvolvimento de Sistemas | Foco em Infraestrutura de TI
 
 📍 Rio de Janeiro, Brasil  
-🎯 Buscando *estágio* ou *vaga júnior* em Infraestrutura, Suporte Técnico ou Redes  
+🎯 Buscando vaga júnior em Suporte Técnico, Infraestrutura de TI, Redes ou Desenvolvimento Front-End  
 🚀 Evoluindo para *Cloud Computing* e *Cibersegurança*
 
 ---
 
 ### 🧠 Sobre mim
 
-Sou estudante do *4º período* de Análise e Desenvolvimento de Sistemas na UNISUAM.  
+Sou estudante do *último período* de Análise e Desenvolvimento de Sistemas na UNISUAM, com previsão de conclusão em junho de 2027.  
 Atualmente estou construindo uma base sólida em infraestrutura através de laboratórios práticos com virtualização, redes e Linux.
 
 Tenho experiência prática com montagem e manutenção de computadores, monitoramento de sistemas e resolução de problemas técnicos. Estou direcionando minha carreira para a área de *Infraestrutura de TI*, com o objetivo de migrar futuramente para Cloud ou Cibersegurança.
+
+Na experiência prática, atuo com suporte técnico nos Supermercados Mundial, com manutenção de computadores, atendimento a chamados, diagnóstico, montagem de setups, troca de hardware e periféricos, atualização de sistemas e instalação de software.
 
 ---
 
@@ -47,8 +49,8 @@ Tenho experiência prática com montagem e manutenção de computadores, monitor
 |--------|-----------|-------------|
 | 🖥️ **[home-lab](https://github.com/robsondev98/home-lab)** | Laboratório virtualizado com Ubuntu + Windows. Configuração de rede interna, compartilhamento de arquivos (Samba), scripts de administração e documentação completa. | VirtualBox, Linux, Redes, Bash |
 | 📱 **[foco-total](https://github.com/robsondev98/foco-total)** | Aplicativo mobile focado em bem-estar digital e produtividade. | React Native, TypeScript |
-| 🧠 **[quiz-back-end](https://github.com/robsondev98/quiz-back-end)** | Sistema de quiz com perguntas e respostas utilizando sessões. | PHP, CSS |
-| 🚗 **[venda-de-carro](https://github.com/robsondev98/venda-de-carro)** | Interface web para venda de veículos. | HTML, CSS |
+| 🍕 **Site de pizzaria** | Site de pizzaria com cardápio digital, carrinho e pedido pelo WhatsApp. | HTML, CSS, JavaScript |
+| 💈 **Site de agendamento para barbearia** | Site de agendamento para barbearia com planos e confirmação pelo WhatsApp. | HTML, CSS, JavaScript |
 
 ---
 
@@ -65,10 +67,9 @@ Tenho experiência prática com montagem e manutenção de computadores, monitor
 
 ### 🎯 Objetivos de carreira
 
-1. Conseguir estágio ou vaga júnior em *Infraestrutura de TI / Suporte Técnico*
+1. Conseguir vaga júnior em *Suporte Técnico, Infraestrutura de TI, Redes ou Desenvolvimento Front-End*
 2. Fortalecer conhecimentos em Linux, redes e servidores
-3. Iniciar estudos em *Cloud Computing* (AWS / Azure)
-4. Evoluir futuramente para áreas de *Cloud* ou *Cibersegurança*
+3. Evoluir para *Cloud* e *Cibersegurança*
 
 ---
 
@@ -82,7 +83,7 @@ Tenho experiência prática com montagem e manutenção de computadores, monitor
 
 ### 📫 Contato
 
-- 📧 Email: **RobsonDev98@gmail.com*
+- 📧 Email: RobsonDev98@gmail.com
 - 💼 LinkedIn: [linkedin.com/in/robson-dias-21688b362](https://linkedin.com/in/robson-dias-21688b362)
 - 🐙 GitHub: [github.com/robsondev98](https://github.com/robsondev98)
 
